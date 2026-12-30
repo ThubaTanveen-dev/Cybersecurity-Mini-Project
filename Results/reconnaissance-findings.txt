@@ -1,1 +1,47 @@
+# Cybersecurity Mini Project
+## System Reconnaissance Findings
 
+### 1. Environment Details
+- Operating System: Alpine Linux v3.22
+- Hostname: practice
+- Current User: student
+- Kernel Version: Linux 6.12.123-0-virt
+- Architecture: i686
+
+### 2. Network Interface Analysis
+- Interface detected: lo (Loopback)
+- Interface status: DOWN
+- MAC Address: 00:00:00:00:00:00
+- MTU: 65536
+
+### 3. Network Connection Analysis
+- No active internet connections were displayed.
+- No established network connections were displayed.
+- No active UNIX domain sockets were displayed.
+
+### 4. Routing Table Analysis
+- No routing entries were displayed.
+- No external network route was detected.
+
+### 5. Host Configuration
+The `/etc/hosts` file contained:
+
+127.0.0.1 localhost practice
+
+### 6. DNS Configuration
+- The `/etc/resolv.conf` file was not found.
+- DNS configuration could not be inspected.
+
+### 7. Available Network Tools
+- ping
+- netstat
+- ip
+
+### 8. Conclusion
+Basic system and network reconnaissance was performed using Linux commands in the EWB Practice Studio.
+
+The environment exposed only a loopback network interface, which was in a DOWN state. No routing entries or active network connections were displayed.
+
+The environment had limited networking functionality, so external network scanning and further testing could not be performed.
+
+These findings represent the practice environment only and do not indicate vulnerabilities in an external system.
