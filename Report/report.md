@@ -136,3 +136,42 @@ The final conclusions will be updated after the practical assessment is complete
 ---
 
 **Project Status:** Practical testing and evidence collection pending.
+## Practical Execution and Findings
+
+### 1. Practice Environment
+The practical activities were conducted using the EWB Tech Linux Practice Studio.
+
+Environment details:
+- Operating System: Alpine Linux v3.22
+- Hostname: practice
+- User: student
+- Kernel: Linux 6.12.123-0-virt
+- Architecture: i686
+
+### 2. Commands Executed
+The following Linux commands were used for system and network reconnaissance:
+
+- `whoami` – Identified the current user.
+- `hostname` – Identified the system hostname.
+- `uname -a` – Displayed kernel and system information.
+- `cat /etc/os-release` – Identified the operating system.
+- `ip addr show` – Inspected network interfaces.
+- `ip route` – Inspected routing information.
+- `netstat -an` – Checked network connections.
+- `id` – Displayed user and group information.
+
+### 3. Practical Observations
+- The practice machine was running Alpine Linux v3.22.
+- Only the loopback interface was visible.
+- The loopback interface was in a DOWN state.
+- No routing entries were displayed.
+- No active network connections were displayed.
+- DNS configuration file was unavailable.
+
+### 4. Limitations
+The practice environment provided limited network functionality. External network scanning and vulnerability testing could not be completed in this environment.
+
+### 5. Practical Conclusion
+The practical exercise demonstrated basic Linux system identification and network reconnaissance techniques. It also helped identify the limitations of the available testing environment.
+
+The observations documented above apply only to the EWB practice machine.
